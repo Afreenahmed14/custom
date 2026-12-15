@@ -1,0 +1,58 @@
+/* CasaLoom Shop All — reference-matched design, scoped only to the Shop page. */
+.casaloom-shop-page{background-color:#fff0f6;background-size:cover;background-position:center top;background-attachment:fixed}
+.casaloom-shop-toolbar{background:linear-gradient(110deg,rgba(255,255,255,.97),rgba(255,238,247,.96) 48%,rgba(241,230,255,.96))!important;border-color:rgba(255,255,255,.98)!important;box-shadow:0 6px 18px rgba(104,43,83,.11),inset 0 1px 0 #fff!important}
+.casaloom-shop-toolbar input,.casaloom-shop-toolbar select{border-color:#e7b6cb!important;background:rgba(255,255,255,.98)!important;color:#54243f!important}
+.casaloom-shop-toolbar input:focus,.casaloom-shop-toolbar select:focus{border-color:#a72c70!important;box-shadow:0 0 0 3px rgba(213,105,159,.15)!important}
+
+/* Compact search, availability, sort and personalisation controls */
+.casaloom-toolbar-row{display:grid;grid-template-columns:minmax(220px,1.35fr) minmax(145px,.8fr) minmax(185px,.95fr) 170px;align-items:end;gap:10px}
+.casaloom-toolbar-row>label{min-width:0}
+.casaloom-toolbar-search{width:100%;max-width:440px;min-width:0}
+.casaloom-toolbar-input{display:block;width:100%;min-width:0;height:34px;min-height:34px;box-sizing:border-box}
+.casaloom-personalised-toggle{display:flex;align-items:center;justify-content:flex-start;gap:8px;width:170px;min-height:34px;padding:0 7px;border:1px solid #edcfdb;border-radius:999px;background:rgba(255,255,255,.8);color:#6f4a5b;font-size:10px;font-weight:600;white-space:nowrap}
+.casaloom-personalised-toggle input[type=checkbox]{appearance:auto!important;-webkit-appearance:checkbox!important;width:15px!important;height:15px!important;min-width:15px!important;min-height:15px!important;max-width:15px!important;max-height:15px!important;flex:0 0 15px!important;margin:0!important;padding:0!important}
+.casaloom-personalised-toggle span{line-height:1.2}
+
+/* Original Shop All floral banner artwork */
+.casaloom-shop-hero{display:block;position:relative;width:100%;aspect-ratio:2048/328;min-height:0;height:auto;padding:0!important;overflow:hidden;border:1px solid rgba(255,255,255,.95);border-radius:17px;background:#f6dce9;box-shadow:0 8px 22px rgba(115,53,88,.12)}
+.casaloom-shop-hero-image{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
+
+/* Tall category photographs with their own caption bars */
+.casaloom-shop-categories{margin-top:14px}
+.casaloom-category-grid{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:10px}
+.casaloom-category-card{display:flex;flex-direction:column;min-width:0;overflow:hidden;border:1px solid rgba(255,255,255,.96);border-radius:17px;background:#fff;text-align:left;box-shadow:0 7px 18px rgba(91,42,77,.13);transition:transform .25s ease,box-shadow .25s ease}
+.casaloom-category-card:hover{transform:translateY(-3px);box-shadow:0 12px 24px rgba(91,42,77,.18)}
+.casaloom-category-card.is-selected{outline:2px solid #d98caf;outline-offset:1px}
+.casaloom-category-photo{position:relative;display:block;width:100%;aspect-ratio:1/1.08;overflow:hidden;background:linear-gradient(145deg,#f5d8e5,#eadcf3)}
+.casaloom-category-photo>img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.casaloom-category-card:hover .casaloom-category-photo>img{transform:scale(1.045)}
+.casaloom-category-sparkle{position:absolute;top:9px;right:10px;color:white;font-size:21px;text-shadow:0 1px 5px rgba(82,35,64,.25)}
+.casaloom-category-caption{display:flex;align-items:center;justify-content:space-between;gap:5px;min-height:43px;padding:8px 11px;background:linear-gradient(100deg,#fffafc,#f5e8fa);color:#63264b;font-size:13px;font-weight:750}
+.casaloom-category-caption svg{flex:0 0 auto}
+.casaloom-all-category .casaloom-category-photo{display:flex;align-items:center;justify-content:center;background:linear-gradient(145deg,#8a3565,#bd6793)}
+.casaloom-all-category-decoration{color:rgba(255,220,237,.55);font-size:82px;line-height:1}
+.casaloom-all-category-star{position:absolute;top:13px;left:14px;color:white;font-size:26px}
+.casaloom-all-category .casaloom-category-caption{background:linear-gradient(100deg,#fff8fb,#f5e6f2)}
+
+/* Left editorial panel and five product cards across */
+.casaloom-products-layout{display:grid;grid-template-columns:230px minmax(0,1fr);align-items:stretch;gap:14px}
+.casaloom-collection-note{display:flex;flex-direction:column;align-items:flex-start;min-width:0;padding:19px 17px;border:1px solid rgba(255,255,255,.96);border-radius:18px;background:linear-gradient(155deg,rgba(255,239,245,.98),rgba(239,220,245,.97));box-shadow:0 8px 22px rgba(104,43,83,.11)}
+.casaloom-note-pill{display:inline-flex;align-items:center;gap:6px;padding:7px 10px;border:1px solid #e6a9c2;border-radius:999px;background:rgba(255,255,255,.86);color:#8b4567;font-size:9px;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
+.casaloom-note-kicker{margin-top:18px;color:#a45c7b;font-size:9px;font-weight:800;letter-spacing:.18em;text-transform:uppercase}
+.casaloom-collection-note h3{margin-top:8px;color:#54243f;font-family:Georgia,serif;font-size:32px;font-weight:500;line-height:1.05}
+.casaloom-collection-note h3 em{color:#ae6688;font-weight:400}
+.casaloom-note-description{margin-top:12px;color:#795468;font-size:11px;line-height:1.75}
+.casaloom-note-thumbnails{display:flex;gap:7px;margin-top:auto;padding-top:15px}
+.casaloom-note-thumbnails img{width:49px;height:55px;object-fit:cover;border:3px solid #fff;border-radius:11px;box-shadow:0 4px 10px rgba(104,43,83,.12)}
+.casaloom-note-button{display:inline-flex;width:100%;align-items:center;justify-content:center;gap:7px;margin-top:13px;padding:10px 12px;border:0;border-radius:999px;background:linear-gradient(100deg,#8b245f,#bd397e);color:#fff;font-size:11px;font-weight:800;transition:transform .2s ease}
+.casaloom-note-button:hover{transform:translateY(-2px)}
+.casaloom-product-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));align-content:start;gap:11px}
+.casaloom-shop-products [data-3d-card]{min-width:0;border:1px solid rgba(221,161,187,.82)!important;border-radius:13px!important;background:linear-gradient(180deg,#fff 0%,#fff9fc 100%)!important;box-shadow:0 6px 16px rgba(104,43,83,.12)!important}
+.casaloom-shop-products [data-3d-card]:hover{box-shadow:0 11px 22px rgba(104,43,83,.18)!important}
+.casaloom-shop-products [data-3d-card]>div:first-child{background:#f8dce8!important}
+.casaloom-shop-products [data-3d-card] button[aria-label*=Save],.casaloom-shop-products [data-3d-card] button[aria-label*=Remove]{border-color:#fff!important;color:#963365!important;box-shadow:0 3px 12px rgba(76,30,61,.15)!important}
+
+@media(max-width:1100px){.casaloom-category-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.casaloom-products-layout{grid-template-columns:190px minmax(0,1fr)}.casaloom-product-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:900px){.casaloom-toolbar-row{grid-template-columns:minmax(160px,1.2fr) minmax(130px,.9fr) minmax(160px,1fr)}.casaloom-personalised-toggle{grid-column:1/-1;width:auto;justify-self:start;padding:0 12px}}
+@media(max-width:700px){.casaloom-shop-page{background-attachment:scroll}.casaloom-shop-hero{aspect-ratio:3.2/1;border-radius:12px}.casaloom-category-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.casaloom-products-layout{grid-template-columns:1fr}.casaloom-collection-note{padding:16px}.casaloom-collection-note h3{font-size:27px}.casaloom-collection-note h3 br{display:none}.casaloom-note-thumbnails{margin-top:8px}.casaloom-product-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}}
+@media(max-width:560px){.casaloom-toolbar-row{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.casaloom-toolbar-search,.casaloom-personalised-toggle{grid-column:1/-1}.casaloom-toolbar-search{max-width:none}.casaloom-personalised-toggle{justify-self:start}}
