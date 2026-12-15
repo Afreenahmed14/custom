@@ -51,10 +51,24 @@ export function isOrderOpen(status: OrderStatus): boolean {
 }
 
 /** A UPI payment the customer may still need to act on from the payment page. */
-export function canOpenPaymentPage(order: { payment_method: string; payment_status: OrderPaymentStatus; order_status: OrderStatus }): boolean {
+// export function canOpenPaymentPage(order: { payment_method: string; payment_status: OrderPaymentStatus; order_status: OrderStatus }): boolean {
+//   return order.payment_method === "upi"
+//     && (order.payment_status === "pending" || order.payment_status === "failed" || order.payment_status === "verification_pending")
+//     && order.order_status !== "cancelled" && order.order_status !== "returned";
+// }
+export function canOpenPaymentPage(order: {
+  payment_method: string | null;
+  payment_status: OrderPaymentStatus;
+  order_status: OrderStatus;
+}): boolean {
   return order.payment_method === "upi"
-    && (order.payment_status === "pending" || order.payment_status === "failed" || order.payment_status === "verification_pending")
-    && order.order_status !== "cancelled" && order.order_status !== "returned";
+    && (
+      order.payment_status === "pending"
+      || order.payment_status === "failed"
+      || order.payment_status === "verification_pending"
+    )
+    && order.order_status !== "cancelled"
+    && order.order_status !== "returned";
 }
 
 /**
